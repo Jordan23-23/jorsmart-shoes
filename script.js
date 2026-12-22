@@ -7,7 +7,23 @@ const PRODUCTS = [
 { id: "oxford-brogue", name: "Oxford Brogue — Coffee/Black", category: "Dress Shoes", description: "Oxford Brogue — Coffee/Black · Dress Shoes", image: "images/oxford-brogue-coffee-black.jpg", price: null, orderName: "Oxford Brogue" },
 { id: "buckle-loafer", name: "Leather Loafer with Buckle", category: "Loafers", description: "Leather Loafer with Buckle · Loafers", image: "images/loafer-black-buckle.jpg", price: null },
 { id: "suede-loafer", name: "Suede Logo Loafer", category: "Loafers", description: "Suede Logo Loafer · Loafers", image: "images/suede-loafer-logo-black.jpg", price: null },
-{ id: "clarks-slides", name: "Clarks Leather Slides", category: "Slides", description: "Clarks Leather Slides · Slides", image: "images/clarks-slides-black.jpg", price: null }
+{ id: "clarks-slides", name: "Clarks Leather Slides", category: "Slides", description: "Clarks Leather Slides · Slides", image: "images/clarks-slides-black.jpg", price: null },
+{ id: "abwoy-h-loafer", name: "Suede H-Buckle Loafer — Black", category: "Loafers", description: "Suede H-Buckle Loafer — Black · Loafers", image: "images/01-black-suede-H-loafer.jpg", price: null },
+{ id: "abwoy-navy-slipon", name: "Knit Slip-On — Navy / Gum Sole", category: "Sneakers", description: "Knit Slip-On — Navy / Gum Sole · Sneakers", image: "images/02-navy-knit-slipon-gum-sole.jpg", price: null },
+{ id: "abwoy-horsebit-loafer", name: "Suede Horsebit Loafer — Black", category: "Loafers", description: "Suede Horsebit Loafer — Black · Loafers", image: "images/03-black-suede-horsebit-loafer.jpg", price: null },
+{ id: "abwoy-patent-chunky-loafer", name: "Patent Chunky Loafer — Black", category: "Loafers", description: "Patent Chunky Loafer — Black · Loafers", image: "images/04-black-patent-chunky-loafer.jpg", price: null },
+{ id: "abwoy-gg-slides", name: "Quilted GG Slides — Black", category: "Slides", description: "Quilted GG Slides — Black · Slides", image: "images/05-black-quilted-GG-slides.jpg", price: null },
+{ id: "abwoy-b-sneakers", name: "B-Logo Casual Sneakers — 3 Colours", category: "Sneakers", description: "B-Logo Casual Sneakers — 3 Colours · Sneakers", image: "images/06-B-logo-sneakers-3-colours.jpg", price: null },
+{ id: "abwoy-blue-slipon", name: "Knit Slip-On — Royal Blue", category: "Sneakers", description: "Knit Slip-On — Royal Blue · Sneakers", image: "images/07-royal-blue-knit-slipon.jpg", price: null },
+{ id: "abwoy-cd-slides", name: "CD Cross Slides — Black", category: "Slides", description: "CD Cross Slides — Black · Slides", image: "images/08-black-CD-cross-slides.jpg", price: null },
+{ id: "abwoy-prada-oxford", name: "Oxford Dress Shoe — Black", category: "Dress Shoes", description: "Oxford Dress Shoe — Black · Dress Shoes", image: "images/09-black-prada-oxford.jpg", price: null },
+{ id: "abwoy-two-tone-chunky-loafer", name: "Two-Tone Chunky Patent Loafer — Black/White", category: "Loafers", description: "Two-Tone Chunky Patent Loafer — Black/White · Loafers", image: "images/10-black-white-two-tone-patent-loafer.jpg", price: null },
+{ id: "abwoy-burgundy-two-tone-loafer", name: "Two-Tone Patent Loafer — Burgundy/White", category: "Loafers", description: "Two-Tone Patent Loafer — Burgundy/White · Loafers", image: "images/11-burgundy-white-two-tone-patent-loafer.jpg", price: null },
+{ id: "abwoy-velvet-chunky-loafer", name: "Patent & Velvet Chunky Loafer — Black", category: "Loafers", description: "Patent & Velvet Chunky Loafer — Black · Loafers", image: "images/12-black-patent-velvet-chunky-loafer.jpg", price: null },
+{ id: "abwoy-boss-slides", name: "Boss Cross Slides — Black", category: "Slides", description: "Boss Cross Slides — Black · Slides", image: "images/13-black-boss-cross-slides.jpg", price: null },
+{ id: "abwoy-dg-slides", name: "DG Slides — Black", category: "Slides", description: "DG Slides — Black · Slides", image: "images/14-black-dg-slides.jpg", price: null },
+{ id: "abwoy-timberland-brown", name: "Suede Lace-Up — Brown / White Sole", category: "Sneakers", description: "Suede Lace-Up — Brown / White Sole · Sneakers", image: "images/15-brown-suede-timberland-laceup.jpg", price: null },
+{ id: "abwoy-timberland-black", name: "Suede Lace-Up — Black / White Sole", category: "Sneakers", description: "Suede Lace-Up — Black / White Sole · Sneakers", image: "images/16-black-suede-timberland-laceup.jpg", price: null }
 ];
 const WHATSAPP = "https://wa.me/233507525267";
 // Requested selection labels, not a claim of available sizes or stock.
