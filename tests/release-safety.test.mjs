@@ -37,3 +37,12 @@ test('stock and order amounts have database constraints', () => {
   assert.match(sql, /check \(quantity between 1 and 99\)/);
   assert.match(sql, /unit_price_pesewas bigint/);
 });
+
+test('blueprint has complete customer and order declarations', () => {
+  const declarations = [...sql.matchAll(/create table if not exists jorsmart_private\\.([a-z_]+) \\(/g)].map(m => m[1]);
+  assert.deepEqual(declarations, ['products', 'variants', 'customers', 'orders', 'order_items', 'payment_events', 'audit_events']);
+  assert.match(sql, /whatsapp_e164 text check \\(whatsapp_e164 ~ '[^']+'\\)/);
+  assert.match(sql, /constraint customer_contact_present check/);
+  assert.match(sql, /customer_id uuid references jorsmart_private\\.customers/);
+  assert.match(sql, /create table if not exists jorsmart_private\\.orders \\(/);
+});
