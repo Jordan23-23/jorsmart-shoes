@@ -36,7 +36,16 @@ create table if not exists jorsmart_private.variants (
 create table if not exists jorsmart_private.customers (
   id uuid primary key default gen_random_uuid(),
   display_name text check (length(display_name) <= 160),
-  whatsapp_e164 text check (whatsapp_e164 ~ '^[+][1-9][0-9]{7,14}draft'
+  whatsapp_e164 text check (whatsapp_e164 ~ '^[+][1-9][0-9]{7,14}$'),
+  email text check (length(email) <= 254),
+  created_at timestamptz not null default now(),
+  constraint customer_contact_present check (whatsapp_e164 is not null or email is not null)
+);
+
+create table if not exists jorsmart_private.orders (
+  id uuid primary key default gen_random_uuid(),
+  customer_id uuid references jorsmart_private.customers(id) on delete restrict,
+  status text not null default 'draft'
     check (status in ('draft','pending_payment','paid','packing','shipped','delivered','cancelled','refunded')),
   currency char(3) not null default 'GHS' check (currency = 'GHS'),
   subtotal_pesewas bigint not null default 0 check (subtotal_pesewas >= 0),
