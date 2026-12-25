@@ -156,8 +156,8 @@ function renderSpotlight(){
  $("spotKicker").textContent="From our collection";$("spotName").textContent=p?.name||"More styles coming soon";
  $("spotDesc").textContent=p?"Discover this style in our current catalogue.":"Browse the collection or contact us to enquire.";
  $("spotPrice").textContent=p?price(p):"";
- if(p){$("spotImg").src=photo(p);$("spotImg").alt=p.name;spot.textContent="View details";spot.dataset.liveSlug=p.slug;}
- else{delete spot.dataset.liveSlug;spot.textContent="Browse collection";}
+ if(p){$("spotImg").style.visibility="visible";$("spotImg").src=photo(p);$("spotImg").alt=p.name;spot.textContent="View details";spot.dataset.liveSlug=p.slug;}
+ else{$("spotImg").style.visibility="hidden";$("spotImg").alt="";delete spot.dataset.liveSlug;spot.textContent="Browse collection";}
 }
 function renderRoom(){
  const host=$("roomItems");if(!host||!roomZone)return;
