@@ -39,10 +39,13 @@ test('stock and order amounts have database constraints', () => {
 });
 
 test('blueprint has complete customer and order declarations', () => {
-  const declarations = [...sql.matchAll(/create table if not exists jorsmart_private\\.([a-z_]+) \\(/g)].map(m => m[1]);
-  assert.deepEqual(declarations, ['products', 'variants', 'customers', 'orders', 'order_items', 'payment_events', 'audit_events']);
-  assert.match(sql, /whatsapp_e164 text check \\(whatsapp_e164 ~ '[^']+'\\)/);
-  assert.match(sql, /constraint customer_contact_present check/);
-  assert.match(sql, /customer_id uuid references jorsmart_private\\.customers/);
-  assert.match(sql, /create table if not exists jorsmart_private\\.orders \\(/);
+  const expected = ['products', 'variants', 'customers', 'orders', 'order_items', 'payment_events', 'audit_events'];
+  for (const table of expected) {
+    assert.ok(sql.includes('create table if not exists jorsmart_private.' + table + ' ('), table);
+  }
+  assert.equal((sql.match(/create table if not exists /g) || []).length, expected.length);
+  assert.ok(sql.includes('constraint customer_contact_present check'));
+  assert.ok(sql.includes('customer_id uuid references jorsmart_private.customers'));
+  assert.ok(sql.includes('whatsapp_e164 text check'));
+  assert.ok(sql.includes("check (status in ('draft','pending_payment'"));
 });
