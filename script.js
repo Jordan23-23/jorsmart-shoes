@@ -27,14 +27,14 @@ const PRODUCTS = [
 ];
 const WHATSAPP = "https://wa.me/233507525267";
 // Requested selection labels, not a claim of available sizes or stock.
-const SIZES = ["UK 40", "UK 41", "UK 42", "UK 43", "UK 44", "UK 45", "UK 46"];
+const SIZES = ["EU 40", "EU 41", "EU 42", "EU 43", "EU 44", "EU 45", "EU 46"];
 const CART_KEY = "jorsmart-cart-v2";
 const arrow = '<svg class="arrow-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 18 18 6M6 6h12v12"/></svg>';
 const escapeHTML = (value) => String(value).replace(/[&<>"']/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[character]);
 const whatsappURL = (message) => `${WHATSAPP}?text=${encodeURIComponent(message).replace(/'/g, "%27")}`;
 const productURL = (product) => whatsappURL(`Hello JorSmart Shoes, I'd like to order the ${product.orderName || product.name}. My size is __. Is it available?`);
 const productById = (id) => PRODUCTS.find((product) => product.id === id);
-const validQuantity = (value) => Number.isSafeInteger(value) && value > 0;
+const validQuantity = (value) => Number.isSafeInteger(value) && value > 0 && value <= 99;
 const hasPrice = (product) => typeof product.price === "number" && Number.isFinite(product.price) && product.price >= 0;
 const money = (value) => new Intl.NumberFormat("en-GH", { style: "currency", currency: "GHS" }).format(value);
 const priceText = (product) => hasPrice(product) ? money(product.price) : "";
@@ -83,6 +83,7 @@ let detailProduct;
 function normalizeCart(value) {
 const clean = [];
 if (!Array.isArray(value)) return clean;
+if (value.length > 500) return clean;
 value.forEach((item) => {
 if (!item || !productById(item.id) || !SIZES.includes(item.size) || !validQuantity(item.quantity)) return;
 const existing = clean.find((row) => row.id === item.id && row.size === item.size);
@@ -123,7 +124,7 @@ ${imageMarkup(product, "cart-image", false)}
 <select id="cart-size-${index}" data-action="size" aria-label="Size for ${escapeHTML(product.name)}">${sizeOptions(item.size)}</select>
 <div class="cart-item-controls"><div class="quantity-stepper">
 <button type="button" data-action="decrease" aria-label="Decrease quantity for ${escapeHTML(product.name)}"${item.quantity === 1 ? " disabled" : ""}>−</button>
-<input type="number" min="1" step="1" value="${item.quantity}" data-action="quantity" aria-label="Quantity for ${escapeHTML(product.name)}">
+<input type="number" min="1" max="99" step="1" value="${item.quantity}" data-action="quantity" aria-label="Quantity for ${escapeHTML(product.name)}">
 <button type="button" data-action="increase" aria-label="Increase quantity for ${escapeHTML(product.name)}">+</button>
 </div><button class="text-button" type="button" data-action="remove" aria-label="Remove ${escapeHTML(product.name)}, ${item.size}">Remove</button></div></div>
 </article>`;
@@ -197,7 +198,7 @@ ${imageMarkup(product, "detail-image", false)}
 <p class="detail-description">${escapeHTML(product.description)}</p><div class="price-slot">${priceText(product)}</div>
 <form id="detail-form"><div class="detail-fields"><div><label class="field-label" for="detail-size">Size</label>
 <select id="detail-size" name="size" required aria-describedby="availability-note"><option value="" disabled selected>Choose your size</option>${sizeOptions()}</select></div>
-<div><label class="field-label" for="detail-quantity">Quantity</label><input id="detail-quantity" name="quantity" type="number" value="1" min="1" step="1" required></div></div>
+<div><label class="field-label" for="detail-quantity">Quantity</label><input id="detail-quantity" name="quantity" type="number" value="1" min="1" max="99" step="1" required></div></div>
 <p class="availability-note" id="availability-note">Availability confirmed on WhatsApp.</p>
 <button class="button add-button" type="submit">Add to Cart ${arrow}</button>
 </form>
