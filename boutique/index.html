@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#191511"><meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Discover the JorSmart virtual footwear boutique and explore our curated men's footwear in Kumasi, Ghana.">
+<title>JorSmart — Step into your world</title>
+<link rel="stylesheet" href="/boutique.css"><script src="/boutique.js" defer></script></head>
+<body><a class="skip" href="#shop">Skip to collection</a>
+<div class="preview">PRIVATE DESIGN PREVIEW <span>• Enquiries only · No online payments</span></div>
+<header class="site-header">
+  <a class="logo" href="#home" aria-label="JorSmart home">JorSmart<span>.</span></a>
+  <nav aria-label="Main navigation"><a href="#shop">Shop</a><a href="#showroom">Showroom</a><a href="#how">How to order</a></nav>
+  <button id="open-bag" class="bag-button" type="button" aria-label="Open shopping bag">Bag <b id="bag-count">0</b></button>
+</header>
+<main id="home">
+<section class="hero" aria-label="JorSmart footwear edit">
+  <div class="hero-copy">
+    <p class="eyebrow">THE FOOTWEAR EDIT · KUMASI</p>
+    <h1>Every step<br><em>makes a statement.</em></h1>
+    <p class="hero-desc">Find your next pair. From effortless everyday styles to your sharpest look.</p>
+    <div class="actions"><a class="btn btn-gold" href="#shop">Shop collection <span>↗</span></a><a class="btn btn-outline" href="#showroom">Enter showroom</a></div>
+    <div class="hero-note">DESIGNED FOR THE WAY YOU MOVE <span>↓ SCROLL TO EXPLORE</span></div>
+  </div>
+  <div class="hero-visual"><img src="/images/loafer-black-white-patent.jpg" alt="Featured JorSmart two-tone loafer">
+   <div class="featured"><small>FEATURED STYLE</small><strong>Two-Tone Patent Loafer</strong><a href="#shop">View details ↗</a></div>
+  </div>
+</section>
+<div class="marquee" aria-hidden="true">OWN YOUR STEP <i>✦</i> GHANA IN MOTION <i>✦</i> FIND YOUR FIT <i>✦</i> JORSMART <i>✦</i> OWN YOUR STEP</div>
+<section class="spotlight section" id="spotlight">
+ <div class="section-heading"><p class="eyebrow">IN THE SPOTLIGHT</p><h2>Different moments.<br><em>One smart step.</em></h2><p>Choose a style to see it up close, or keep scrolling to explore the collection.</p></div>
+ <div class="spot-card"><img src="/images/05-black-quilted-GG-slides.jpg" alt="Black quilted slides"><div><span>EVERYDAY ESSENTIALS</span><h3>Black Quilted Slides</h3><p>Effortless for everyday wear. Ask us to confirm size and stock.</p><a href="#shop">Explore this style ↗</a></div></div>
+</section>
+<section class="showroom section" id="showroom">
+ <div class="section-heading"><p class="eyebrow">A DIFFERENT WAY TO SHOP</p><h2>Step inside.</h2><p>Explore our virtual boutique, discover a display and find your next style. Or browse the catalogue directly below.</p></div>
+ <div class="boutique-entry">
+  <div class="entry-top"><span class="logo">JorSmart<span>.</span></span><span>VIRTUAL BOUTIQUE</span></div>
+  <div class="glass-doors"><div class="glass glass-left"></div><div class="glass glass-right"></div><div class="door-handles"><span></span><span></span></div></div>
+  <div class="entry-copy"><p class="eyebrow">YOUR NEXT STOP</p><h3>Welcome to<br>JorSmart.</h3><a class="btn btn-gold" href="#shop">Enter the boutique ↗</a></div>
+  <p class="entry-caption">Illustrated virtual showroom • select styles in the catalogue</p>
+ </div>
+ <p class="subtle">Prefer a traditional store? <a href="#shop">Go directly to shop ↗</a></p>
+</section>
+<section class="catalog section" id="shop">
+ <div class="section-heading"><p class="eyebrow">THE COLLECTION</p><h2>Find your<br><em>next pair.</em></h2><p>Browse our footwear edit. Select your preferred size and enquire on WhatsApp. Stock, pricing and available sizes require confirmation.</p></div>
+ <div class="filters"><div class="filter-pills" role="group" aria-label="Product categories">
+  <button class="active" data-cat="all">All footwear</button><button data-cat="Slides">Slippers</button><button data-cat="Loafers">Loafers</button><button data-cat="Dress Shoes">Dress shoes</button><button data-cat="Sneakers">Casual</button>
+ </div><label class="search-label"><span class="sr">Search products</span><input id="search" placeholder="Search footwear" type="search" aria-label="Search footwear"></label></div>
+ <div class="catalog-status"><span id="count">Loading collection…</span><span id="data-status">Staging catalogue</span></div>
+ <div class="products" id="products" aria-live="polite"></div><p class="empty" id="empty" hidden>No products match your search. Try another category or keyword.</p>
+</section>
+<section id="how" class="how section"><div class="section-heading"><p class="eyebrow">MADE SIMPLE</p><h2>From your screen<br><em>to your feet.</em></h2><p>Choose your pair, enquire about stock, and arrange delivery directly with JorSmart.</p></div>
+<div class="steps"><article><span>01</span><h3>Choose your pair</h3><p>Browse the collection and request your preferred EU size.</p></article><article><span>02</span><h3>Confirm in chat</h3><p>Ask us to confirm availability, prices and fulfilment details. No online payment is collected here.</p></article><article><span>03</span><h3>Delivery & support</h3><p>Delivery location and fees are agreed with you before any order is confirmed.</p></article></div></section>
+</main>
+<footer><a class="logo" href="#home">JorSmart<span>.</span></a><p>Every step makes a statement.</p><div><a href="#shop">Shop collection</a><a href="#showroom">Virtual showroom</a><a href="/admin">Staging staff login</a></div><small>Private staging preview. Products and prices are not confirmed; no real payments or checkout.</small></footer>
+<dialog id="detail" class="detail"><button class="close" data-close="detail" aria-label="Close product">×</button><div id="detail-body"></div></dialog>
+<dialog id="bag" class="bag"><button class="close" data-close="bag" aria-label="Close bag">×</button><h2>Your bag <span id="bag-count-dialog"></span></h2><div id="bag-lines"></div><p class="subtle">Prices and stock are confirmed in WhatsApp. No online checkout is active.</p><a class="btn btn-gold" id="enquire-bag" href="#" target="_blank" rel="noopener noreferrer">Enquire about bag on WhatsApp ↗</a></dialog>
+</body></html>
