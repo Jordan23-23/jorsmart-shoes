@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>JorSmart Staging — Catalogue Admin</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;background:#151a19;color:#edf2f0}h1{font-size:1.75rem}h2{font-size:1.2rem}p{color:#c3d1c9}a{color:#93e2bd}label{display:block;margin:.7rem 0 .25rem}input,select,button{font:inherit;padding:.7rem;border-radius:.45rem;border:1px solid #667a72}input,select{width:100%;background:#242f2b;color:white}button{background:#9ee6c1;color:#102018;font-weight:700;cursor:pointer;margin-top:1rem}button:disabled{opacity:.5}section{border:1px solid #3a5147;padding:1.25rem;margin:1rem 0;border-radius:.8rem}#status{min-height:1.5em}small{color:#adc1b6}.actions{display:flex;gap:1rem;flex-wrap:wrap}.actions button{flex:1}#product-editor[hidden],#auth-panel[hidden]{display:none}
+</style></head><body>
+<header><h1>JorSmart · Staging admin</h1><p>Catalogue management only. No payments, live orders, or production changes.</p><a href="/">Back to staging storefront</a></header>
+<main><p id="status" role="status" aria-live="polite"></p>
+<section id="auth-panel"><h2>Staff sign-in</h2><p>Only explicitly approved staff can sign in. Use your Supabase Auth email and password.</p><form id="login"><label for="email">Email</label><input id="email" type="email" autocomplete="username" required><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required><button type="submit">Sign in</button></form></section>
+<section id="product-editor" hidden><div class="actions"><h2>Products</h2><button id="logout" type="button">Sign out</button></div>
+<label for="product">Select product</label><select id="product"></select>
+<form id="editor"><label for="name">Product name</label><input id="name" maxlength="180" required>
+<label for="category">Category</label><select id="category"><option>Dress Shoes</option><option>Loafers</option><option>Slides</option><option>Sneakers</option></select>
+<label for="sizes">Verified EU sizes (comma-separated, leave blank if unknown)</label><input id="sizes" placeholder="40, 41, 42">
+<label for="price">Verified price (GHS; leave blank if unknown)</label><input id="price" type="number" min="0" step="0.01" placeholder="Not confirmed">
+<label><input id="published" type="checkbox" style="width:auto"> Publish product in staging API</label><small>Published products are visible through the public staging catalogue API. This does not change the existing storefront or activate checkout.</small>
+<div class="actions"><button type="submit">Save changes</button><button type="button" id="reload">Reload</button></div></form></section></main>
+<script src="/admin.js" defer></script></body></html>
