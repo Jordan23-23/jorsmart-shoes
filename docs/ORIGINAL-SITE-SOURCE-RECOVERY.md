@@ -2,6 +2,14 @@
 
 Date: 2026-12-25
 
+## Verified recovery update — 2026-12-25 08:32 UTC
+
+**Recovered.** The authorized original Site's source repository was opened read-only, and its checked-out commit `e24ad1c2cf3a0d77df86be83a30d892884bda16d` matches the latest saved Site version. It includes the original storefront HTML, CSS and JavaScript; all 16 main and 16 angle images; hero and entrance/interior assets (desktop and mobile); and the original test admin/tracking source. The complete verified master archive and adapted staging archive were saved privately for the owner, not published to this public repository.
+
+Staging integration is deployed on an isolated route, keeping the previous staging root and protected admin unchanged. All 40 uploaded storefront assets were verified against the source hashes, and the existing staging catalogue returned 22 records. Nine original product photos were visibly matched to staging catalogue rows; all 22 rows are retained, and seven unmatched original references remain displayed separately. No database rows were edited. The original galleries, slideshow, virtual boutique, navigation, filters, bag, and WhatsApp links were tested. Extra database-only products have main photo and zoom only. Checkout preview is non-persistent and payment remains disabled. Anonymous catalogue editing returns 401.
+
+Actual iPhone confirmation and signed-in administrator password setup/login remain pending. The recovery API is configured, but the built-in Supabase email sending limit temporarily blocked retries. No changes were made to the original Site, production domain/DNS or unrelated projects. The sections below document the initial discovery state before this verified recovery.
+
 ## Authoritative original
 - Original ChatGPT Sites preview: https://jorstride-preview.williamsbanie.chatgpt.site
 - Production JorSmart: https://jorsmart.com
