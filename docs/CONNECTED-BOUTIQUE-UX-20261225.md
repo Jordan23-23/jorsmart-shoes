@@ -22,3 +22,9 @@ Scope: staging only. No DNS, live payments, production or Supabase schema change
 
 ## Reconstruction
 For the connected preview only, replace its old /catalogue-lab.js injection with /connected-boutique-ux.js; serve this file as same-origin application/javascript and no-store. Rewrite #section links and /original/#top for this preview; keep /original/ base for assets. Simplify preview copy and remove developer-only inset, leave /original/ route and assets unchanged. Do not set payments live. Treat the existing Cloudflare version as source of truth for its other features; never overwrite with earlier Worker snapshots.
+
+## Follow-up reliability pass — 17:31 UTC
+- Shopping bag stores only non-sensitive product slug, color, size and quantity locally on device; quantities editable and survive reload. Stale options cannot be submitted; catalogue outage retains the saved bag, no orders/payments sent.
+- Common synonyms: slippers/slides/sandals, sneakers/trainers/casual, dress/formal/loafers. Search slippers returned five appropriate styles.
+- For the two owner-approved color pairs, selecting Black or Burgundy/White uses its existing matching product photo and absolute photo link in WhatsApp and bag. One listing, no future per-color photo upload required; optional reference photo fallback for all other listings. Only use known mappings when the representative image matches the expected original path.
+- Live browser verified Black EU42 correct photo URL, Qty 2 persisted after reload; bag WhatsApp draft included quantity and exact photo; test removed. Burgundy/White alternate image loaded (1552px), matching enquiry link. No messages sent. No changes to production, original boutique, other Workers, or databases.
