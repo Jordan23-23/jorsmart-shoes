@@ -16,7 +16,7 @@ const availabilityFor=(p,color)=>variantFor(p,color)?.availability||"unconfirmed
 const photoFor=(p,color)=>{const v=variantFor(p,color);if(v?.image&&(v.image.startsWith("/images/")||v.image.startsWith("https://llrqbsbajpltiggxnefa.supabase.co/storage/v1/object/public/jorsmart-product-photos/staging/")))return v.image;const match=knownColorPhotos[p.slug];return match&&photo(p)===match.main&&(p.available_colors||[]).includes(color)&&Object.hasOwn(match.colors,color)?match.colors[color]:photo(p);};
 const photoLink=(p,color)=>{try{const src=photoFor(p,color);return src?new URL(src,location.origin).href:"";}catch{return "";}};
 const productLink=p=>location.origin+"/boutique-connected-preview/?product="+encodeURIComponent(p.slug)+"#shop";
-const whatsapp=text=>"https://wa.me/233507525267?text="+encodeURIComponent(text);
+const whatsapp=text=>"https://wa.me/233558102770?text="+encodeURIComponent(text);
 const contact=(p,color="Not selected",size="")=>whatsapp("Hello JorSmart! I would like to enquire about "+p.name+". Preferred color: "+color+(size?(". EU size: "+size):"")+". "+price(p)+". Please confirm stock and delivery.\nProduct: "+productLink(p)+"\nPhoto: "+photoLink(p,color));
 // JORSMART_LAB_RECONCILE_V3: update edited records and remove stale cards on outage.
 // JORSMART_VARIANT_GROUP_V1: group only staff-specified shared styles.
