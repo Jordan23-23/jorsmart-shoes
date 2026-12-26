@@ -1,0 +1,33 @@
+name: JorSmart release safeguards
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+permissions:
+  contents: read
+jobs:
+  source-safety:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/*.test.mjs
+      - name: Package staging files
+        run: node scripts/build-staging.mjs
+      - name: Check staged files and block private source exposure
+        run: |
+          test -f dist/index.html
+          test -f dist/script.js
+          test -f dist/styles.css
+          test "$(find dist/images -type f | wc -l)" -eq 22
+          test ! -e dist/backend
+          test ! -e dist/docs
+          test ! -e dist/.github
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jorsmart-staging-static
+          path: dist/
+          retention-days: 7
