@@ -15,7 +15,7 @@ A new order enquiry has arrived.
 Reference: {reference}
 Items: {number of pairs}
 Status: Awaiting stock and price confirmation
-Open your private Storefront Studio: https://storefront-studio-jordan.williamsbanie.chatgpt.site
+Open your private Storefront Studio: <private workspace URL>
 Review the product details, stock, delivery and quotation there. No customer contacts or supplier costs should appear in the email notification itself.
 Staging previews are prominently labeled TEST and do not indicate a real sale.
 
@@ -24,8 +24,8 @@ Subject: JorSmart — daily order summary {date}
 Body: New website enquiries; total orders and outstanding stock checks; quotes; confirmed payments; courier dispatch outstanding; deliveries; sales, supplier costs, courier cost, actual fees, net profit. Report real amounts only from a verified live source after launch. Link to private Studio; no customer PII in email.
 
 ## Free-first email activation gate
-- Use one verified owner email chosen/approved by Jordan.
+- Use one verified owner email chosen/approved by Owner.
 - Cloudflare Free Email Sending supports verified account destinations without paid plan, but sender-domain onboarding and verification are required: https://developers.cloudflare.com/changelog/post/2026-11-24-email-sending-workers-free/ . Do not change DNS without explicit approval.
 - Resend Free offers 100 transactional mails/day, up to 3,000/mo at published limit; onboarding sender can send only to Resend account owner. https://resend.com/features/email-api and https://resend.com/docs/guides/neon-integration . Provision a dedicated restricted sending-only key through a supported private channel; never extract the SMTP auth credential or embed keys in client code/GitHub. Do not enable paid overages.
 - Verify recipient and sender, show draft for approval, send a single test to owner only after approval, confirm receipt; configure bounded idempotent retry and suppression. Avoid direct sends from unauthenticated public requests. Do not send customer emails, SMS or WhatsApp until explicitly approved and consent/eligibility established.
-- Keep preview/test data distinct from actual requests. Before public purchase: verify legal/privately collected contact details, delivery quote, cancellation/returns notice, actual stock/pricing, secure order and payment processing, and get explicit production/DNS/live-payment approval.
+- Keep preview/test data distinct from actual requests. Before public purchase: verify legal/privately collected contact details, delivery coverage and estimated arrival, cancellation/returns notice, actual stock/pricing, secure order and payment processing, and get explicit production/DNS/live-payment approval.
