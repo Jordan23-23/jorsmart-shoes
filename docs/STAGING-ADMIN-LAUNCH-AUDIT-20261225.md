@@ -8,7 +8,7 @@ Date: 2026-12-25. Scope: Supabase project `llrqbsbajpltiggxnefa`, Cloudflare sta
 - Do not copy or request password; account credentials remain with owner.
 
 ## Database checks (live Supabase read-only queries)
-- One confirmed admin Auth user matching `williamsbanie@gmail.com`, with a password configured and one staff allowance.
+- One confirmed admin Auth user matching `<verified owner contact>`, with a password configured and one staff allowance.
 - `public.jorsmart_catalog`: row-level security enabled; 3 policies (anonymous SELECT only for published records; authenticated SELECT published/staff; authenticated UPDATE requires staff membership in both USING and WITH CHECK).
 - Anonymous has zero INSERT, UPDATE, or DELETE table grants in public or jorsmart_private schemas.
 - Authenticated UPDATE column privileges are limited to name, category, price_pesewas, sizes_eu, is_published.
