@@ -1,12 +1,12 @@
 # JorSmart — launch policies and operational gate (DRAFT, NOT APPROVED FOR PUBLICATION)
 
-Status: staging only. No real payments, no production/DNS or external messaging. Dispatch origin: Adum, Kumasi. Proposed nationwide delivery subject to courier coverage. Business WhatsApp: +233 55 810 2770.
+Status: staging only. No real payments, no production/DNS or external messaging. Dispatch origin: Adum, Kumasi. Free nationwide delivery is approved; confirm address coverage and arrival estimate before order acceptance. Business WhatsApp: +233 55 810 2770.
 
 ## Ordering
-Select footwear, preferred size, color and quantity, then send an enquiry through WhatsApp. We will confirm availability, retail price, delivery cost and estimated arrival before you accept an order. A shopping bag or enquiry is not a confirmed order. Online checkout is not currently available.
+Select footwear, preferred size, color and quantity, then send an enquiry through WhatsApp. We will confirm availability, retail price, free delivery and estimated arrival before you accept an order. A shopping bag or enquiry is not a confirmed order. Online checkout is not currently available.
 
 ## Delivery
-JorSmart dispatches orders from Adum, Kumasi and arranges nationwide delivery subject to courier coverage. Delivery fee and estimated arrival are quoted individually before order acceptance. Tracking details will be shared where available.
+JorSmart dispatches orders from Adum, Kumasi and arranges nationwide delivery subject to courier coverage. No delivery charge is added; coverage and estimated arrival are confirmed individually before order acceptance. Tracking details will be shared where available.
 
 ## Returns
 For eligible online purchases, customers may cancel within 14 days after receiving goods. Contact JorSmart to arrange a return/exchange; only the direct return cost may be charged for an eligible change-of-mind return. If an item is incorrect or defective, contact us for an appropriate remedy. Exchanges depend on stock. If goods become unavailable after payment, notify promptly and refund within seven days of notification. Statutory rights remain unaffected. Review with applicable Ghana law and verified business details before publication.
@@ -19,11 +19,11 @@ Complete controller legal identity/address, data processors and international tr
 Product photos must show actual goods; lighting and screens can affect appearance. Confirm actual product style, size, color, stock, material and provenance. Only advertise verified brand and authenticity claims. Never use fake reviews, false scarcity or AI-generated angles as actual evidence.
 
 ## Before public trading
-- Abwoy: verified cost, available EU sizes, exact colors/quantity, authenticity/material, quote freshness.
-- Jordan: final retail margins, legal business name/status, registration details, full business address and email. Confirm ORC, DPC, PCSRC/e-commerce and tax obligations as applicable.
-- Courier: route-specific quote, estimated delivery time, tracking/returns/remote-area coverage, current licence; confirm actual terms before publishing.
+- Supplier: verified cost, available EU sizes, exact colors/quantity, authenticity/material, quote freshness.
+- Owner: final retail margins, legal business name/status, registration details, full business address and email. Confirm ORC, DPC, PCSRC/e-commerce and tax obligations as applicable.
+- Delivery: confirm destination coverage, timing, tracking, return arrangements and applicable courier compliance; no customer delivery charge.
 - Review final customer terms, returns process and privacy notice; obtain launch approval.
-- No storefront payment until verified payout accounts, split integration and webhook/transaction verification are tested and specifically approved. No real payments now.
+- No storefront payment until the verified merchant account and server-side webhook/transaction verification are tested and specifically approved. No real payments now.
 
 ## Courier quote draft (not sent)
 Hello, I'm preparing to launch JorSmart, an online footwear store based in Adum, Kumasi. I'm looking for a reliable delivery partner for orders across Ghana. Please share rates and estimated delivery times for standard shoe parcels from Adum to Kumasi, Accra, other regional capitals and remote districts. Could you clarify pickup arrangements, tracking, proof of delivery, return charges and your process for lost or damaged parcels? Thank you.
