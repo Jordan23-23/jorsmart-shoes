@@ -14,7 +14,7 @@ export default {
   else if(!["GET","HEAD"].includes(request.method)||path==="/api/test-enquiry")return new Response("Preview only. Orders and payments disabled.",{status:405,headers});
   if(isTest){/* Exact test-only route, Worker validates and applies both quotas. */}
   else if(path==="/"||path==="/original"||path==="/original/"||path==="/boutique-connected-preview")url.pathname="/boutique-connected-preview/";
-  else if(!(path==="/boutique-connected-preview/"||path==="/connected-boutique-ux.js"||path==="/theme-settings.js"||path==="/api/catalog"||path==="/original/app.js"||path==="/original/style.css"||path.startsWith("/original/assets/")||path.startsWith("/original/products/")||path.startsWith("/images/")))return new Response("Not available in the preview.",{status:404,headers});
+  else if(!(path==="/boutique-connected-preview/"||path==="/connected-boutique-ux.js"||path==="/theme-settings.js"||path==="/api/catalog"||path==="/original/app.js"||path==="/original/style.css"||path==="/original/favicon.svg"||path.startsWith("/original/assets/")||path.startsWith("/original/products/")||path.startsWith("/images/")))return new Response("Not available in the preview.",{status:404,headers});
   try{
    const upstream=await env.JORSMART_STAGE.fetch(new Request(url,request));
    const h=new Headers(upstream.headers);
