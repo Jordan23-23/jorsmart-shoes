@@ -1,6 +1,6 @@
 # JorSmart Storefront Studio integration (staging only)
 
-Connected owner-private Site: https://storefront-studio-jordan.williamsbanie.chatgpt.site  
+Connected owner-private Site: <private workspace URL>  
 Customer review: https://staging-review.jorsmart-shop.pages.dev/  
 Supabase project: llrqbsbajpltiggxnefa (JorSmart Staging only). No production/domain/DNS, payment, other project or paid service changes.
 
